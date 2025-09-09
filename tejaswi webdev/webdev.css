@@ -1,0 +1,79 @@
+
+
+.top-banner {
+    height: 80vh;
+    background: url();
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: beige;
+    padding: 20px;
+}
+
+.banner-text {
+    background: rgb(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.banner-text h1 {
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+.banner-text p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.banner-btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+}
+
+.product-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax (220px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: yellow;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 6px rgb(0, 0, 0, 0.3);
+    transition: 0.5s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card :hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 1.2rem;
+}
+
+.footer {
+    background: orange;
+    color: black;
+    margin-top: 50px;
+    border-radius: 20px 0px 20px 0px;
+    justify-content: center;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
